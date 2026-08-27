@@ -14,10 +14,10 @@ env/
 *.swp
 *.swo
 
-# Jupyter Notebooks (if any)
+# Jupyter Notebooks 
 .ipynb_checkpoints/
 
-# Data files (if you have them in the folder)
+# Data files
 *.jpg
 *.jpeg
 *.png
@@ -26,7 +26,7 @@ env/
 *.bmp
 *.gif
 
-# Output/results folders (keep the code, not the generated images)
+# Output/results folders 
 results/
 output/
 
@@ -38,5 +38,5 @@ Thumbs.db
 *.log
 *.tmp
 
-# The MATLAB original files (since you said you translated it)
+# The MATLAB original files 
 *.m
