@@ -85,7 +85,7 @@ Sample output:
 
 | Before Tuning | After Tuning |
 |---|---|
-| ![Before](docs/image4_before.png) | ![After](docs/image4_after.png) |
+| ![Before](data/img08.jpg) | ![After](results/img08_04lines.png) |
 
 ---
 
