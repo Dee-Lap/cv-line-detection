@@ -1,0 +1,42 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE files (VS Code, PyCharm)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebooks (if any)
+.ipynb_checkpoints/
+
+# Data files (if you have them in the folder)
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.bmp
+*.gif
+
+# Output/results folders (keep the code, not the generated images)
+results/
+output/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+
+# The MATLAB original files (since you said you translated it)
+*.m
